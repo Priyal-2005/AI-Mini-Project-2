@@ -1,0 +1,18 @@
+Newton's Law of Universal Gravitation states that every mass attracts every other mass in the universe.
+
+The gravitational force between two objects depends on:
+1. The masses of the two objects.
+2. The distance between their centers.
+
+The force is directly proportional to the product of the two masses.
+The force is inversely proportional to the square of the distance between them.
+
+The mathematical formula is:
+
+F = G * (m1 * m2) / r^2
+
+Where:
+F is gravitational force,
+G is the gravitational constant,
+m1 and m2 are the masses,
+r is the distance between the centers.
